@@ -11,5 +11,3 @@ My [Linux audit tool](https://github.com/CLERC-Tom/Finsec-Auditor) checks system
 In my [Proxmox lab](https://github.com/CLERC-Tom/Wazuh-SOC-Lab-Proxmox), I configured Wazuh to detect repeated failed RDP logins and block the source IP address.
 
 My [investigation reports](https://github.com/CLERC-Tom/SOC-Analyst-Lab-Reports) show how I investigated phishing, network intrusions and endpoint malware in a lab environment.
-
-[LinkedIn](https://www.linkedin.com/in/tom-clerc/)
